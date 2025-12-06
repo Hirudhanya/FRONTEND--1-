@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <div class="body-grid">
+    <div class="bg-image-left"></div>
+
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>If you have a question or concern regarding one of our products, please contact us.</p>
+      <p>Call us on our Toll-free number: +91-1800-22-3000</p>
+
+      <form action="/submitContact" method="post" enctype="multipart/form-data">
+        <label>Title:</label><br>
+        <input type="radio" name="title" value="Ms."> Ms.
+        <input type="radio" name="title" value="Mrs."> Mrs.
+        <input type="radio" name="title" value="Mr."> Mr.<br><br>
+
+        <label>First Name:</label>
+        <input type="text" name="firstName" required><br>
+
+        <label>Last Name:</label>
+        <input type="text" name="lastName" required><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required><br>
+
+        <label>Address Line 1:</label>
+        <input type="text" name="address1"><br>
+
+        <label>Address Line 2:</label>
+        <input type="text" name="address2"><br>
+
+        <label>City:</label>
+        <input type="text" name="city"><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required><br>
+        <small class="note">* Your age must be above or equal to 18.</small><br>
+
+        <label>Topic:</label>
+        <select name="topic">
+          <option>Haircolor/Highlights/Bleaches</option>
+          <option>Skincare</option>
+          <option>Facewash</option>
+        </select><br>
+
+        <label>Your Message:</label>
+        <textarea name="message" rows="5"></textarea><br>
+
+        <label>Upload Image:</label>
+        <input type="file" name="image"><br><br>
+
+        <input type="checkbox" required> I hereby accept the terms and conditions<br><br>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div class="bg-image-right"></div>
+  </div>
+</body>
+</html>

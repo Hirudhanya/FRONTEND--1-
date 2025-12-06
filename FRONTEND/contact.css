@@ -1,0 +1,152 @@
+/* General reset and body styling */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden; /* Prevent page scroll */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Grid layout */
+.body-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  background-color: #b08a58;
+  height: 100vh;
+}
+
+/* Shared background image style */
+.bg-image-left,
+.bg-image-right {
+  background-repeat: repeat;
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+  height: 100vh;
+}
+
+/* Specific background images */
+.bg-image-left {
+  background-image: url('images/contact.img\(20\).jpg');
+}
+
+.bg-image-right {
+  background-image: url('images/contact\ image\(4\).jpg');
+}
+
+
+/* Contact form container */
+.container {
+  background-color: #fff8f0;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(208, 149, 82, 0.2);
+  max-width: 700px;
+  width: 100%;
+  z-index: 1;
+
+  max-height: 100vh;       /* Limit height */
+  overflow-y: auto;        /* Scroll if content exceeds */
+}
+
+/* Optional custom scroll bar */
+.container::-webkit-scrollbar {
+  width: 8px;
+}
+.container::-webkit-scrollbar-thumb {
+  background-color: #c2b2a3;
+  border-radius: 4px;
+}
+.container::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* Headings */
+h1 {
+  color: #6f4e37;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+p {
+  text-align: center;
+  color: #5c4430;
+  margin-bottom: 20px;
+}
+
+/* Labels and input styling */
+label {
+  color: #4b3a2f;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c2b2a3;
+  border-radius: 6px;
+  background-color: #fdf7f1;
+  margin-bottom: 18px;
+  font-size: 15px;
+  color: #4b3a2f;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+/* Small note */
+.note {
+  color: #a94442;
+  font-size: 13px;
+  margin-top: -14px;
+  margin-bottom: 12px;
+}
+
+/* Button styling */
+button {
+  background-color: #a9745a;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #8e5f45;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .body-grid {
+    grid-template-columns: 0fr 1fr 0fr;
+  }
+
+  .bg-image-left,
+  .bg-image-right {
+    display: none;
+  }
+
+  .container {
+    padding: 20px;
+  }
+}
